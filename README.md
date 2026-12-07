@@ -142,16 +142,12 @@ if you have any changes, please modify them yourself. Test results on different 
 If you use this work in your research, please cite:
 
 ```bibtex
-@article{he2026imagefusion,
-  author  = {He, Congbing and Jia, Zhenhong and Zhao, Hui and Song, Sensen and Wang, Jiajia and Shi, Fei},
-  title   = {Image Fusion Based on Prior Information},
-  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
-  year    = {2026},
-  volume  = {48},
-  number  = {10},
-  pages   = {11682--11699},
-  month   = oct,
-  doi     = {10.1109/TPAMI.2026.3690497}
+@article{he2026image,
+  title={Image fusion based on prior information},
+  author={He, Congbing and Jia, Zhenhong and Zhao, Hui and Song, Sensen and Wang, Jiajia and Shi, Fei},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year={2026},
+  publisher={IEEE}
 }
 ```
 
