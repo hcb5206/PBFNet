@@ -3,12 +3,6 @@
 # PBFNet: Image Fusion Based on Prior Information
 
 **IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)**  
-Volume 48, Issue 10, October 2026, pp. 11682–11699
-
-**Congbing He · Zhenhong Jia · Hui Zhao · Sensen Song · Jiajia Wang · Fei Shi**
-
-Xinjiang University
-
 [Paper & Supplementary Material](https://doi.org/10.1109/TPAMI.2026.3690497) · [Data & Pretrained Models](https://drive.google.com/drive/folders/1hi1Vyg6Iwg4aBrGApyO38xUh8s767sTx?usp=drive_link) · [Citation](#citation)
 
 </div>
