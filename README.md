@@ -1,5 +1,51 @@
-# Project Name
-The implementation code of PBFNet and PBFNet-U.
+<div align="center">
+
+# PBFNet: Image Fusion Based on Prior Information
+
+**IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)**  
+Volume 48, Issue 10, October 2026, pp. 11682–11699
+
+**Congbing He · Zhenhong Jia · Hui Zhao · Sensen Song · Jiajia Wang · Fei Shi**
+
+Xinjiang University
+
+[Paper & Supplementary Material](https://doi.org/10.1109/TPAMI.2026.3690497) · [Data & Pretrained Models](https://drive.google.com/drive/folders/1hi1Vyg6Iwg4aBrGApyO38xUh8s767sTx?usp=drive_link) · [Citation](#citation)
+
+</div>
+
+Official implementation of **PBFNet** and its unified version **PBFNet-U**.
+
+## Overview
+
+PBFNet builds the fused image on a foundation of source-image prior information. A prior switch constructs this foundation, while the learned branch focuses on complementary information and detail enhancement. The framework combines Dense Residual Dense Blocks (DRDBs), channel attention, and a gradient-enhanced loss.
+
+- **Prior-based fusion:** source-image priors provide the structural foundation of the output.
+- **Feature extraction and integration:** DRDBs connect convolutional layers and blocks, and channel attention combines encoded features.
+- **Task coverage:** multi-focus (MFF), multi-exposure (MEF), visible–infrared (VIF), and multimodal medical fusion (MMF), with a unified PBFNet-U variant.
+
+## Network Architecture
+
+![Overall architecture of PBFNet, including the prior switch, DRDBs, and channel attention](docs/assets/pbfnet-architecture.png)
+
+*Figure 2 from the paper. The prior branch supplies the output foundation, and the learned encoder–decoder branch adds complementary information.*
+
+## Qualitative Results
+
+![Multi-focus fusion comparison on MFI-WHU and RealMFF, including PBFNet-U and PBFNet](docs/assets/pbfnet-mff-comparison.jpg)
+
+*Figure 5 from the paper. Multi-focus fusion examples from MFI-WHU and RealMFF. PBFNet-U and PBFNet appear in the final two columns of the lower comparison panel.*
+
+## Contents
+
+- [Installation](#installation)
+- [Data and pretrained models](#data)
+- [MFF](#mff)
+- [MEF](#mef)
+- [VIF and target detection](#vif)
+- [MMF](#mmf)
+- [PBFNet-U](#pbfnet-u)
+- [Notes](#please-note)
+- [Citation](#citation)
 
 ## Installation
 Use the following command to install the required dependencies:
@@ -96,3 +142,23 @@ if you have any changes, please modify them yourself. Test results on different 
 
 
 
+
+## Citation
+
+If you use this work in your research, please cite:
+
+```bibtex
+@article{he2026imagefusion,
+  author  = {He, Congbing and Jia, Zhenhong and Zhao, Hui and Song, Sensen and Wang, Jiajia and Shi, Fei},
+  title   = {Image Fusion Based on Prior Information},
+  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year    = {2026},
+  volume  = {48},
+  number  = {10},
+  pages   = {11682--11699},
+  month   = oct,
+  doi     = {10.1109/TPAMI.2026.3690497}
+}
+```
+
+The architecture and comparison figures above are reproduced from the accompanying paper and retain their original attribution. Please refer to the publisher's terms for reuse of paper figures.
